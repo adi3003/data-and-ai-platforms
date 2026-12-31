@@ -1,0 +1,23 @@
+main{display:grid;gap:20px;padding-bottom:48px}
+form{display:flex;gap:10px;flex-wrap:wrap}
+form input{flex:1;min-width:200px}
+.chips button{font-weight:400;padding:6px 12px;font-size:.92rem;text-align:left}
+.answer{border-top:1px solid var(--line);padding-top:20px;margin-top:20px}
+.answer h2{margin-bottom:4px}
+.text{font-size:1.1rem;margin:0 0 2px}
+.big{font-size:2.6rem;font-weight:650;line-height:1.2;margin:10px 0}
+.bars{display:grid;grid-template-columns:minmax(5em,max-content) 1fr;gap:6px 12px;align-items:center;margin:14px 0}
+.bars>span{overflow-wrap:anywhere;max-width:14em}
+.bars>div{display:flex;align-items:center;gap:8px}
+.bars i{height:20px;min-width:2px;background:var(--accent);border-radius:0 4px 4px 0}
+.bars b{font-weight:500;font-variant-numeric:tabular-nums}
+.chart{position:relative;margin:14px 0}
+.chart svg{display:block;width:100%;height:auto}
+.chart text{fill:var(--soft);font-size:12px}
+.chart .grid-line{stroke:var(--line)}
+.chart .curve{fill:none;stroke:var(--accent);stroke-width:2}
+.chart circle{fill:var(--accent);stroke:var(--card);stroke-width:1.5}
+.chart .guide{stroke:var(--soft);stroke-dasharray:3 3}
+.tip{position:absolute;transform:translate(-50%,-120%);background:var(--ink);color:var(--card);border-radius:6px;padding:4px 9px;font-size:.85rem;pointer-events:none;white-space:nowrap}
+details{margin-top:12px}summary{cursor:pointer;color:var(--soft)}
+details table,details pre{margin-top:8px}

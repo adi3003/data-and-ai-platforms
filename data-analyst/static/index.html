@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Analyst</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/page.css">
+</head>
+<body>
+<header class="top">
+  <h1>Data Analyst</h1>
+  <p class="soft">Open a CSV file and ask questions about it. You get a number, a chart or a table, and you can always look at the SQL behind it.</p>
+  <span class="tag" id="mode"></span>
+</header>
+<main>
+  <section class="card">
+    <label class="drop" id="drop"><strong>Drop a CSV file here</strong> or click to choose
+      <span class="soft" style="display:block">The first line holds the names of the columns, up to 50 MB</span><input type="file" accept=".csv,text/csv"></label>
+    <div class="row"><button data-sample="bike_rentals.csv">Try bike rentals</button><button class="quiet" data-sample="library_loans.csv">Try library loans</button></div>
+    <div class="status" id="status" role="status"></div>
+  </section>
+  <section class="card" id="work" hidden>
+    <h2 id="title"></h2>
+    <details><summary>Columns and first rows</summary><div class="scroll" id="columns"></div><div class="scroll" id="preview"></div></details>
+    <form id="form" style="margin-top:16px"><input type="text" id="question" maxlength="500" aria-label="Your question" placeholder="Which station earns the most on rainy days?"><button>Ask</button></form>
+    <div class="row chips" id="suggestions"></div>
+    <div id="answers" aria-live="polite"></div>
+  </section>
+</main>
+<script src="/static/ui.js"></script>
+<script src="/static/page.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+date,station,weather,temperature,rentals,income
+2025-01-01,Harbour,sunny,3,21,136.50
+2025-01-03,Old Town,sunny,5,40,200.00
+2025-01-05,Old Town,sunny,6,46,230.00
+2025-01-07,Old Town,sunny,0,22,110.00
+2025-01-09,Harbour,cloudy,7,19,123.50
+2025-01-11,Old Town,sunny,6,40,200.00
+2025-01-13,Harbour,rainy,3,7,45.50
+2025-01-15,Central Park,cloudy,7,36,198.00
+2025-01-17,Harbour,sunny,4,25,162.50
+2025-01-19,Harbour,sunny,6,29,188.50
+2025-01-21,Harbour,cloudy,3,17,110.50
+2025-01-23,Central Park,cloudy,3,34,187.00
+2025-01-25,Old Town,sunny,8,46,230.00
+2025-01-27,Old Town,sunny,4,35,175.00
+2025-01-29,Old Town,rainy,0,8,40.00
+2025-01-31,Old Town,sunny,2,27,135.00
+2025-02-01,Central Park,sunny,10,75,412.50
+2025-02-03,Harbour,sunny,9,37,240.50
+2025-02-05,Harbour,sunny,8,29,188.50
+2025-02-07,Old Town,sunny,6,45,225.00
+2025-02-09,Central Park,cloudy,9,52,286.00
+2025-02-11,Old Town,sunny,6,44,220.00
+2025-02-13,Harbour,sunny,8,27,175.50
+2025-02-15,Old Town,rainy,3,10,50.00
+2025-02-17,Central Park,sunny,4,44,242.00
+2025-02-19,Central Park,cloudy,6,39,214.50
+2025-02-21,Old Town,sunny,7,47,235.00
+2025-02-23,Old Town,sunny,6,42,210.00
+2025-02-25,Harbour,sunny,8,34,221.00
+2025-02-27,Harbour,rainy,8,10,65.00
+2025-03-01,Harbour,sunny,15,45,292.50
+2025-03-03,Central Park,cloudy,14,52,286.00
+2025-03-05,Central Park,rainy,14,23,126.50
+2025-03-07,Central Park,rainy,9,19,104.50
+2025-03-09,Harbour,sunny,8,28,182.00
+2025-03-11,Central Park,rainy,13,19,104.50
+2025-03-13,Harbour,cloudy,7,21,136.50
+2025-03-15,Old Town,rainy,10,15,75.00
+2025-03-17,Harbour,cloudy,8,19,123.50
+2025-03-19,Harbour,sunny,9,28,182.00
+2025-03-21,Central Park,sunny,10,73,401.50
+2025-03-23,Old Town,sunny,15,70,350.00
+2025-03-25,Harbour,cloudy,9,21,136.50
+2025-03-27,Old Town,sunny,13,52,260.00
+2025-03-29,Central Park,sunny,12,80,440.00
+2025-03-31,Old Town,sunny,9,50,250.00
+2025-04-01,Central Park,rainy,14,24,132.00
+2025-04-03,Harbour,cloudy,16,36,234.00
+2025-04-05,Old Town,cloudy,14,43,215.00
+2025-04-07,Central Park,sunny,12,77,423.50
+2025-04-09,Central Park,sunny,13,73,401.50
+2025-04-11,Old Town,cloudy,14,47,235.00
+2025-04-13,Old Town,cloudy,17,50,250.00
+2025-04-15,Old Town,sunny,14,68,340.00
+2025-04-17,Central Park,sunny,14,80,440.00
+2025-04-19,Old Town,sunny,19,70,350.00
+2025-04-21,Harbour,cloudy,14,27,175.50
+2025-04-23,Old Town,sunny,12,57,285.00
+2025-04-25,Central Park,rainy,19,28,154.00
+2025-04-27,Old Town,sunny,12,60,300.00
+2025-04-29,Old Town,sunny,15,58,290.00
+2025-05-01,Old Town,sunny,25,88,440.00
+2025-05-03,Old Town,sunny,25,105,525.00
+2025-05-05,Old Town,cloudy,17,48,240.00
+2025-05-07,Central Park,sunny,17,86,473.00
+2025-05-09,Central Park,cloudy,25,95,522.50
+2025-05-11,Old Town,cloudy,22,72,360.00
+2025-05-13,Harbour,rainy,24,15,97.50
+2025-05-15,Harbour,cloudy,22,44,286.00
+2025-05-17,Old Town,cloudy,22,61,305.00
+2025-05-19,Old Town,sunny,18,82,410.00
+2025-05-21,Central Park,cloudy,22,85,467.50
+2025-05-23,Harbour,cloudy,22,42,273.00
+2025-05-25,Old Town,rainy,22,27,135.00
+2025-05-27,Old Town,cloudy,24,60,300.00
+2025-05-29,Central Park,sunny,22,92,506.00
+2025-05-31,Central Park,sunny,18,94,517.00
+2025-06-01,Old Town,sunny,22,92,460.00
+2025-06-03,Old Town,sunny,22,94,470.00
+2025-06-05,Old Town,sunny,21,71,355.00
+2025-06-07,Old Town,sunny,22,81,405.00
+2025-06-09,Harbour,sunny,,60,390.00
+2025-06-11,Harbour,sunny,24,49,318.50
+2025-06-13,Old Town,sunny,26,86,430.00
+2025-06-15,Central Park,cloudy,28,97,533.50
+2025-06-17,Old Town,sunny,26,105,525.00
+2025-06-19,Old Town,rainy,27,32,160.00
+2025-06-21,Harbour,cloudy,22,43,279.50
+2025-06-23,Harbour,cloudy,29,57,370.50
+2025-06-25,Central Park,cloudy,25,80,440.00
+2025-06-27,Harbour,sunny,23,53,344.50
+2025-06-29,Harbour,sunny,29,69,448.50
+2025-07-01,Harbour,sunny,31,65,422.50
+2025-07-03,Harbour,cloudy,31,52,338.00
+2025-07-05,Old Town,sunny,30,101,505.00
+2025-07-07,Old Town,cloudy,27,71,355.00
+2025-07-09,Central Park,sunny,25,103,566.50
+2025-07-11,Harbour,sunny,25,63,409.50
+2025-07-13,Harbour,sunny,32,71,461.50
+2025-07-15,Old Town,sunny,24,86,430.00
+2025-07-17,Old Town,sunny,28,100,500.00
+2025-07-19,Harbour,sunny,26,56,364.00
+2025-07-21,Harbour,sunny,27,60,390.00
+2025-07-23,Harbour,rainy,27,18,117.00
+2025-07-25,Central Park,sunny,27,132,726.00
+2025-07-27,Central Park,cloudy,30,86,473.00
+2025-07-29,Central Park,cloudy,28,99,544.50
+2025-07-31,Old Town,sunny,30,92,460.00
+2025-08-01,Central Park,cloudy,27,82,451.00
+2025-08-03,Harbour,sunny,25,52,338.00
+2025-08-05,Central Park,cloudy,23,73,401.50
+2025-08-07,Harbour,sunny,28,58,377.00
+2025-08-09,Old Town,rainy,23,25,125.00
+2025-08-11,Harbour,cloudy,26,50,325.00
+2025-08-13,Central Park,rainy,27,40,220.00
+2025-08-15,Central Park,sunny,27,111,610.50
+2025-08-17,Old Town,rainy,28,28,140.00
+2025-08-19,Old Town,sunny,27,106,530.00
+2025-08-21,Central Park,cloudy,23,73,401.50
+2025-08-23,Old Town,cloudy,28,84,420.00
+2025-08-25,Old Town,sunny,31,116,580.00
+2025-08-27,Harbour,sunny,29,65,422.50
+2025-08-29,Central Park,rainy,24,32,176.00
+2025-08-31,Old Town,rainy,25,24,120.00
+2025-09-01,Harbour,cloudy,19,37,240.50
+2025-09-03,Central Park,cloudy,18,61,335.50
+2025-09-05,Central Park,sunny,25,103,566.50
+2025-09-07,Central Park,sunny,23,113,621.50
+2025-09-09,Harbour,rainy,21,17,110.50
+2025-09-11,Central Park,rainy,24,29,159.50
+2025-09-13,Central Park,sunny,23,96,528.00
+2025-09-15,Harbour,sunny,19,49,318.50
+2025-09-17,Central Park,rainy,25,38,209.00
+2025-09-19,Central Park,rainy,26,35,192.50
+2025-09-21,Central Park,sunny,18,105,577.50
+2025-09-23,Old Town,sunny,22,90,450.00
+2025-09-25,Harbour,sunny,20,50,325.00
+2025-09-27,Central Park,sunny,21,98,539.00
+2025-09-29,Central Park,sunny,23,118,649.00
+2025-10-01,Old Town,cloudy,16,55,275.00
+2025-10-03,Central Park,sunny,14,70,385.00
+2025-10-05,Old Town,sunny,20,82,410.00
+2025-10-07,Harbour,sunny,15,43,279.50
+2025-10-09,Harbour,rainy,16,13,84.50
+2025-10-11,Old Town,sunny,15,74,370.00
+2025-10-13,Harbour,sunny,17,41,266.50
+2025-10-15,Old Town,sunny,19,76,380.00
+2025-10-17,Old Town,sunny,15,75,375.00
+2025-10-19,Old Town,cloudy,15,44,220.00
+2025-10-21,Old Town,sunny,12,62,310.00
+2025-10-23,Old Town,sunny,17,68,340.00
+2025-10-25,Central Park,sunny,14,83,456.50
+2025-10-27,Old Town,cloudy,13,42,210.00
+2025-10-29,Harbour,rainy,17,13,84.50
+2025-10-31,Harbour,rainy,14,13,84.50
+2025-11-01,Old Town,sunny,8,53,265.00
+2025-11-03,Central Park,cloudy,12,55,302.50
+2025-11-05,Central Park,cloudy,13,50,275.00
+2025-11-07,Harbour,sunny,6,26,169.00
+2025-11-09,Central Park,sunny,9,69,379.50
+2025-11-11,Old Town,sunny,11,58,290.00
+2025-11-13,Harbour,rainy,7,8,52.00
+2025-11-15,Harbour,sunny,8,28,182.00
+2025-11-17,Harbour,cloudy,8,23,149.50
+2025-11-19,Harbour,cloudy,10,28,182.00
+2025-11-21,Central Park,sunny,13,68,374.00
+2025-11-23,Central Park,rainy,5,16,88.00
+2025-11-25,Old Town,sunny,13,63,315.00
+2025-11-27,Harbour,cloudy,5,17,110.50
+2025-11-29,Old Town,sunny,6,44,220.00
+2025-12-01,Central Park,rainy,9,18,99.00
+2025-12-03,Central Park,sunny,4,44,242.00
+2025-12-05,Central Park,cloudy,3,29,159.50
+2025-12-07,Harbour,sunny,8,31,201.50
+2025-12-09,Harbour,rainy,9,10,65.00
+2025-12-11,Old Town,sunny,6,36,180.00
+2025-12-13,Central Park,sunny,4,48,264.00
+2025-12-15,Old Town,sunny,1,30,150.00
+2025-12-17,Central Park,rainy,9,17,93.50
+2025-12-19,Harbour,rainy,8,9,58.50
+2025-12-21,Central Park,rainy,6,15,82.50
+2025-12-23,Central Park,sunny,3,47,258.50
+2025-12-25,Harbour,sunny,6,26,169.00
+2025-12-27,Central Park,cloudy,2,29,159.50
+2025-12-29,Old Town,rainy,8,12,60.00
+2025-12-31,Harbour,cloudy,1,14,91.00
