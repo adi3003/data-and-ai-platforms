@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fast Model Server</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/page.css">
+</head>
+<body>
+<header class="top">
+  <h1>Fast Model Server</h1>
+  <p class="soft">When many people ask at once, a model is faster if it works on many photos in one step. Try it, and measure the difference on your computer.</p>
+</header>
+<main class="grid">
+  <section class="card">
+    <h2>One photo</h2>
+    <label class="drop" id="drop"><strong>Drop a photo here</strong> or click to choose
+      <span class="soft" style="display:block">JPG, PNG or WebP</span><input type="file" accept="image/*"></label>
+    <div class="row"><button class="quiet" data-sample="bicycles.jpg">Bicycles</button><button class="quiet" data-sample="cafe-trike.jpg">Trike</button><button class="quiet" data-sample="desk.jpg">Desk</button></div>
+    <div class="status" id="status" role="status"></div>
+    <img class="preview" id="photo" alt="Your photo" hidden>
+    <div id="best"></div>
+  </section>
+  <section class="card">
+    <h2>Many visitors at once</h2>
+    <p class="soft">The same visitors use the server twice: first every photo goes through the model alone, then in batches.</p>
+    <div class="row">
+      <label>Visitors <select id="clients"><option>1</option><option>8</option><option selected>32</option><option>64</option></select></label>
+      <label>Photos <select id="requests"><option>100</option><option selected>300</option><option>1000</option></select></label>
+      <button id="compare">Compare</button>
+    </div>
+    <div class="scroll"><table id="table" style="margin-top:14px" hidden>
+      <thead><tr><th></th><th class="num">One by one</th><th class="num">In batches</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <p id="answer"></p>
+  </section>
+</main>
+<script src="/static/ui.js"></script>
+<script src="/static/page.js"></script>
+</body>
+</html>

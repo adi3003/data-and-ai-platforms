@@ -1,0 +1,19 @@
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).parent.parent
+sys.path.insert(0, str(ROOT))
+
+
+@pytest.fixture
+def replace(monkeypatch):
+    """Put a stand-in in the place of a function or a setting, in every file of the project that uses it."""
+    def put(name, value):
+        users = [module for key, module in list(sys.modules.items()) if (key == "main" or key.startswith("core.")) and hasattr(module, name)]
+        assert users, f"nothing has the name {name}"
+        for module in users:
+            monkeypatch.setattr(module, name, value)
+
+    return put

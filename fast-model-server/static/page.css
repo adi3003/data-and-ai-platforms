@@ -1,0 +1,5 @@
+.bar{height:8px;border-radius:4px;background:var(--line);margin:3px 0 12px}
+.bar i{display:block;height:100%;border-radius:4px;background:var(--accent)}
+.line{display:flex;justify-content:space-between;gap:12px}
+#photo{max-height:260px;margin:14px 0}
+#answer{font-size:1.1rem;font-weight:600;margin-top:16px}
