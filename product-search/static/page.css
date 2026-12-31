@@ -1,0 +1,18 @@
+main{display:grid;gap:20px;padding-bottom:48px}
+#ask{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px}
+@media (max-width:640px){#ask{grid-template-columns:minmax(0,1fr)}}
+#photo{max-width:100%;max-height:170px;border-radius:8px;margin:0 auto}
+#photo:not([hidden]){display:block}
+#form{display:flex;gap:10px}
+#form input{flex:1;min-width:0}
+#price{width:8.5em}
+#mix{margin-top:14px;max-width:360px}
+.scale{display:flex;gap:10px;align-items:center}
+.scale input{flex:1;accent-color:var(--accent)}
+.chips button{font-weight:400;padding:6px 12px;font-size:.92rem}
+#products{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+#products article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+#products img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#f3f1ec}
+#products div{padding:10px 12px}
+#products b{display:block;overflow-wrap:anywhere}
+#products button{padding:3px 10px;font-size:.85rem;font-weight:400;margin-top:6px}
