@@ -1,0 +1,9 @@
+main{display:grid;gap:20px;padding-bottom:48px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media (max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+#form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+#form input,#form select{width:100%}
+#form button{align-self:end}
+#why{margin:8px 0 0;padding-left:20px}
+#verdict{font-size:1.15rem;font-weight:600;margin:16px 0 4px}
+td ul{margin:0;padding-left:16px}

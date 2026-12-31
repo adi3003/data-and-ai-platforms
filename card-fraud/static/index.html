@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Card Fraud Finder</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/page.css">
+</head>
+<body>
+<header class="top">
+  <h1>Card Fraud Finder</h1>
+  <p class="soft">A team can check only a few payments each day. This model learns from past payments, puts the most suspicious ones on top, and says why. All payments here are invented.</p>
+</header>
+<main>
+  <section class="card">
+    <h2>What a team would find</h2>
+    <label>The team has time to check <select id="budget"><option>5</option><option selected>10</option><option>20</option><option>40</option></select> payments a day</label>
+    <div class="status" id="status" role="status"></div>
+    <div class="stats" id="stats"></div>
+    <p class="soft" id="data"></p>
+  </section>
+  <section class="card">
+    <h2>Try a payment</h2>
+    <div class="two">
+      <form id="form">
+        <label class="field">Card number (0 to 499) <input type="number" id="card" min="0" max="499" value="7" required></label>
+        <label class="field">Amount in rupees <input type="number" id="amount" min="1" step="any" value="450" required></label>
+        <label class="field">Shop <select id="shop"></select></label>
+        <label class="field">Country <select id="country"></select></label>
+        <label class="field">Hour of the day <input type="number" id="hour" min="0" max="23" value="15" required></label>
+        <label class="field">Same payments in the hour before <input type="number" id="before" min="0" max="10" value="0" required></label>
+        <label style="align-self:center"><input type="checkbox" id="online"> online</label>
+        <button>Check it</button>
+      </form>
+      <div aria-live="polite">
+        <p class="soft" id="history"></p>
+        <p id="verdict"></p><p class="soft" id="rank"></p><ul id="why"></ul>
+        <div class="row"><button class="quiet" id="honest">Fill in a normal payment</button><button class="quiet" id="thief">Fill in a thief</button></div>
+      </div>
+    </div>
+  </section>
+  <section class="card">
+    <h2>The most suspicious payments of the test days</h2>
+    <div class="scroll"><table><thead><tr><th>When</th><th>Card</th><th class="num">Amount</th><th>Where</th><th>Why it is here</th><th>Really fraud?</th></tr></thead><tbody id="alerts"></tbody></table></div>
+  </section>
+</main>
+<script src="/static/ui.js"></script>
+<script src="/static/page.js"></script>
+</body>
+</html>
